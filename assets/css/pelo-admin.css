@@ -1,0 +1,20 @@
+/* pelo-admin.css: Pelo Admin, the back office in the Pelo look. Load order: Bootstrap, ../assets/css/gb-base.css,
+   ../pelo/assets/css/pelo.css (colours, header, blocks, buttons), ../assets/css/gb-admin.css (the shared shell), then this file.
+   It follows Pelo's colour presets, because it only reuses Pelo's own properties. */
+[data-gb-direction="p"] {
+  --gb-aside-bg: var(--gb-head-bg);
+  --gb-aside-on-bg: var(--gb-acc-bot);
+  --gb-aside-on-fg: var(--gb-acc-fg);
+  --gb-aside-count-bg: var(--gb-acc-bot);
+  --gb-aside-count-fg: var(--gb-acc-fg);
+  --gb-chart-bar: light-dark(#b9b4aa, #565b64);
+  --gb-chart-now: var(--gb-acc-bot);
+}
+
+@layer components {
+  /* The menu runs along Pelo's own white header, where the current item drops as a tab; figures are centred and thin */
+  .gb-head .gb-aside-brand { padding: 0; }
+  .gb-aside-nav .nav-link { font-size: .8125rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+  .gb-stat { text-align: center; }
+  .gb-stat-value { font: 300 clamp(1.75rem, 7vw, 2.5rem)/1.15 var(--gb-round); }
+}
